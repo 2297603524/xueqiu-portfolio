@@ -75,7 +75,7 @@
         }
       ],
       "aShares": {
-        "marketValue": 12558732,
+        "marketValue": 12447713,
         "holdings": [
           {
             "code": "600900.SH",
@@ -84,11 +84,11 @@
             "delta": 10000,
             "op": "add",
             "costPrice": 25.09,
-            "currentPrice": 31.96,
-            "marketValue": 4698120,
-            "weight": 0.23946124736245117,
-            "profitAmount": 1009890,
-            "profitRatio": 0.2738142686329215
+            "currentPrice": 30.92,
+            "marketValue": 4545240,
+            "weight": 0.23166901653463673,
+            "profitAmount": 857010,
+            "profitRatio": 0.23236349143084903
           },
           {
             "code": "000933.SZ",
@@ -97,11 +97,11 @@
             "delta": -15000,
             "op": "reduce",
             "costPrice": 26.355,
-            "currentPrice": 20.77,
-            "marketValue": 2128925,
-            "weight": 0.10851043311816351,
-            "profitAmount": -572463,
-            "profitRatio": -0.21191424777082152
+            "currentPrice": 20.73,
+            "marketValue": 2124825,
+            "weight": 0.10830145780161433,
+            "profitAmount": -576562,
+            "profitRatio": -0.21343198634035287
           },
           {
             "code": "000807.SZ",
@@ -110,11 +110,11 @@
             "delta": 10100,
             "op": "add",
             "costPrice": 20.564,
-            "currentPrice": 20.01,
-            "marketValue": 1902951,
-            "weight": 0.09699263112258176,
-            "profitAmount": -52685,
-            "profitRatio": -0.026940283991441282
+            "currentPrice": 19.56,
+            "marketValue": 1860156,
+            "weight": 0.0948113875441129,
+            "profitAmount": -95480,
+            "profitRatio": -0.048823186150554435
           },
           {
             "code": "511880.SH",
@@ -123,11 +123,11 @@
             "delta": 0,
             "op": "hold",
             "costPrice": 100.639,
-            "currentPrice": 101.002,
-            "marketValue": 1818036,
-            "weight": 0.09266454843849056,
-            "profitAmount": 6534,
-            "profitRatio": 0.003606951579407581
+            "currentPrice": 101.076,
+            "marketValue": 1819368,
+            "weight": 0.09273243993157435,
+            "profitAmount": 7866,
+            "profitRatio": 0.004342253003308833
           },
           {
             "code": "001286.SZ",
@@ -136,11 +136,11 @@
             "delta": -20000,
             "op": "reduce",
             "costPrice": 9.153,
-            "currentPrice": 9.68,
-            "marketValue": 968000,
-            "weight": 0.049338562541368196,
-            "profitAmount": 52700,
-            "profitRatio": 0.05757675079208994
+            "currentPrice": 10.02,
+            "marketValue": 1002000,
+            "weight": 0.05107152858104435,
+            "profitAmount": 86700,
+            "profitRatio": 0.09472304162569639
           },
           {
             "code": "600595.SH",
@@ -149,11 +149,11 @@
             "delta": 0,
             "op": "hold",
             "costPrice": 6.027,
-            "currentPrice": 4.45,
-            "marketValue": 534000,
-            "weight": 0.027217760740796088,
-            "profitAmount": -189240,
-            "profitRatio": -0.2616558818649411
+            "currentPrice": 4.51,
+            "marketValue": 541200,
+            "weight": 0.027584741784492217,
+            "profitAmount": -182040,
+            "profitRatio": -0.2517006802721089
           },
           {
             "code": "600989.SH",
@@ -162,11 +162,11 @@
             "delta": -5000,
             "op": "reduce",
             "costPrice": 19.796,
-            "currentPrice": 19.27,
-            "marketValue": 269780,
-            "weight": 0.013750575828936271,
-            "profitAmount": -7364,
-            "profitRatio": -0.026571024449383706
+            "currentPrice": 21.61,
+            "marketValue": 302540,
+            "weight": 0.01542033957775365,
+            "profitAmount": 25396,
+            "profitRatio": 0.09163467367144879
           },
           {
             "code": "601225.SH",
@@ -175,17 +175,17 @@
             "delta": -7000,
             "op": "reduce",
             "costPrice": 11.314,
-            "currentPrice": 27.15,
-            "marketValue": 238920,
-            "weight": 0.012177654299983149,
-            "profitAmount": 139357,
-            "profitRatio": 1.3996818101467208
+            "currentPrice": 28.68,
+            "marketValue": 252384,
+            "weight": 0.012863908851694908,
+            "profitAmount": 152821,
+            "profitRatio": 1.534912497790348
           }
         ]
       },
       "hShares": {
         "marketValueHKD": null,
-        "marketValueCNY": 4067034,
+        "marketValueCNY": 4496636,
         "holdings": [
           {
             "code": "01898.HK",
@@ -194,11 +194,11 @@
             "delta": 0,
             "op": "hold",
             "costPriceHKD": -3.04,
-            "marketValueCNY": 1529294,
-            "weight": 0.07794748725530902,
-            "profitAmountCNY": 2033529,
+            "marketValueCNY": 1753821,
+            "weight": 0.08939153625502573,
+            "profitAmountCNY": 2258708,
             "profitRatio": null,
-            "currentPriceHKD": 9.22
+            "currentPriceHKD": 10.56
           },
           {
             "code": "00902.HK",
@@ -207,11 +207,11 @@
             "delta": 0,
             "op": "hold",
             "costPriceHKD": 3.908,
-            "marketValueCNY": 1365893,
-            "weight": 0.06961900537739363,
-            "profitAmountCNY": 435133,
-            "profitRatio": 0.4675025588536337,
-            "currentPriceHKD": 5.735
+            "marketValueCNY": 1480936,
+            "weight": 0.0754826998509955,
+            "profitAmountCNY": 548972,
+            "profitRatio": 0.5890481064483112,
+            "currentPriceHKD": 6.21
           },
           {
             "code": "00883.HK",
@@ -220,11 +220,11 @@
             "delta": 0,
             "op": "hold",
             "costPriceHKD": 25.66,
-            "marketValueCNY": 526692,
-            "weight": 0.02684527498144452,
-            "profitAmountCNY": -128100,
-            "profitRatio": -0.19563522992985188,
-            "currentPriceHKD": 20.64
+            "marketValueCNY": 556501,
+            "weight": 0.02836462747193589,
+            "profitAmountCNY": -99138,
+            "profitRatio": -0.15120810600155882,
+            "currentPriceHKD": 21.78
           },
           {
             "code": "01030.HK",
@@ -233,11 +233,11 @@
             "delta": 0,
             "op": "hold",
             "costPriceHKD": 0.78,
-            "marketValueCNY": 559057,
-            "weight": 0.028494905742448014,
-            "profitAmountCNY": 194149,
-            "profitRatio": 0.532051282051282,
-            "currentPriceHKD": 1.195
+            "marketValueCNY": 613650,
+            "weight": 0.031277488536684495,
+            "profitAmountCNY": 248271,
+            "profitRatio": 0.6794871794871795,
+            "currentPriceHKD": 1.31
           },
           {
             "code": "00700.HK",
@@ -246,11 +246,11 @@
             "delta": 0,
             "op": "hold",
             "costPriceHKD": 366.769,
-            "marketValueCNY": 86098,
-            "weight": 0.004388379708354049,
-            "profitAmountCNY": -7494,
-            "profitRatio": -0.0800749245437865,
-            "currentPriceHKD": 337.4
+            "marketValueCNY": 91728,
+            "weight": 0.004675338496688658,
+            "profitAmountCNY": -1985,
+            "profitRatio": -0.02118227003917999,
+            "currentPriceHKD": 359
           }
         ]
       },
