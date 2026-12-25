@@ -1,0 +1,263 @@
+{
+  "title": "月报",
+  "subtitle": "",
+  "currency": "CNY",
+  "history": [
+    {
+      "month": "2026-08",
+      "label": "2026 年 8 月",
+      "summary": {
+        "totalAssets": 19619542,
+        "availableCash": 1196718,
+        "cashRatio": 0.060996
+      },
+      "monthlyPL": {
+        "profit": 206000,
+        "ratio": 0.0106,
+        "note": "8 月官方月报（游戏仓）"
+      },
+      "categories": [
+        {
+          "type": "open",
+          "label": "新开仓",
+          "count": 0,
+          "stocks": []
+        },
+        {
+          "type": "close",
+          "label": "清仓",
+          "count": 0,
+          "stocks": []
+        },
+        {
+          "type": "add",
+          "label": "加仓",
+          "count": 2,
+          "stocks": [
+            {
+              "code": "600900.SH",
+              "name": "长江电力",
+              "delta": 10000
+            },
+            {
+              "code": "000807.SZ",
+              "name": "云铝股份",
+              "delta": 10100
+            }
+          ]
+        },
+        {
+          "type": "reduce",
+          "label": "减仓",
+          "count": 4,
+          "stocks": [
+            {
+              "code": "000933.SZ",
+              "name": "神火股份",
+              "delta": -15000
+            },
+            {
+              "code": "001286.SZ",
+              "name": "陕西能源",
+              "delta": -20000
+            },
+            {
+              "code": "600989.SH",
+              "name": "宝丰能源",
+              "delta": -5000
+            },
+            {
+              "code": "601225.SH",
+              "name": "陕西煤业",
+              "delta": -7000
+            }
+          ]
+        }
+      ],
+      "aShares": {
+        "marketValue": 12406385,
+        "holdings": [
+          {
+            "code": "600900.SH",
+            "name": "长江电力",
+            "shares": 147000,
+            "delta": 10000,
+            "op": "add",
+            "costPrice": 25.09,
+            "currentPrice": 30.91,
+            "marketValue": 4543770,
+            "weight": 0.23159409123821545,
+            "profitAmount": 855540,
+            "profitRatio": 0.2319649262654444
+          },
+          {
+            "code": "000933.SZ",
+            "name": "神火股份",
+            "shares": 102500,
+            "delta": -15000,
+            "op": "reduce",
+            "costPrice": 26.355,
+            "currentPrice": 20.54,
+            "marketValue": 2105350,
+            "weight": 0.10730882504800571,
+            "profitAmount": -596038,
+            "profitRatio": -0.22064124454562706
+          },
+          {
+            "code": "000807.SZ",
+            "name": "云铝股份",
+            "shares": 95100,
+            "delta": 10100,
+            "op": "add",
+            "costPrice": 20.564,
+            "currentPrice": 19.39,
+            "marketValue": 1843989,
+            "weight": 0.09398736219224689,
+            "profitAmount": -111647,
+            "profitRatio": -0.05709006029955259
+          },
+          {
+            "code": "511880.SH",
+            "name": "银华日利",
+            "shares": 18000,
+            "delta": 0,
+            "op": "hold",
+            "costPrice": 100.639,
+            "currentPrice": 101.09,
+            "marketValue": 1819620,
+            "weight": 0.0927452842681037,
+            "profitAmount": 8118,
+            "profitRatio": 0.00448136408350647
+          },
+          {
+            "code": "001286.SZ",
+            "name": "陕西能源",
+            "shares": 100000,
+            "delta": -20000,
+            "op": "reduce",
+            "costPrice": 9.153,
+            "currentPrice": 10.05,
+            "marketValue": 1005000,
+            "weight": 0.05122443734925107,
+            "profitAmount": 89700,
+            "profitRatio": 0.09800065552277944
+          },
+          {
+            "code": "600595.SH",
+            "name": "中孚实业",
+            "shares": 120000,
+            "delta": 0,
+            "op": "hold",
+            "costPrice": 6.027,
+            "currentPrice": 4.45,
+            "marketValue": 534000,
+            "weight": 0.027217760740796088,
+            "profitAmount": -189240,
+            "profitRatio": -0.2616558818649411
+          },
+          {
+            "code": "600989.SH",
+            "name": "宝丰能源",
+            "shares": 14000,
+            "delta": -5000,
+            "op": "reduce",
+            "costPrice": 19.796,
+            "currentPrice": 21.44,
+            "marketValue": 300160,
+            "weight": 0.01529903195497632,
+            "profitAmount": 23016,
+            "profitRatio": 0.083047080218226
+          },
+          {
+            "code": "601225.SH",
+            "name": "陕西煤业",
+            "shares": 8800,
+            "delta": -7000,
+            "op": "reduce",
+            "costPrice": 11.314,
+            "currentPrice": 28.92,
+            "marketValue": 254496,
+            "weight": 0.012971556624512437,
+            "profitAmount": 154933,
+            "profitRatio": 1.5561251546756232
+          }
+        ]
+      },
+      "hShares": {
+        "marketValueHKD": null,
+        "marketValueCNY": 4498219,
+        "holdings": [
+          {
+            "code": "01898.HK",
+            "name": "中煤能源",
+            "shares": 195000,
+            "delta": 0,
+            "op": "hold",
+            "costPriceHKD": -3.04,
+            "marketValueCNY": 1754438,
+            "weight": 0.08942298449168691,
+            "profitAmountCNY": 2259504,
+            "profitRatio": null,
+            "currentPriceHKD": 10.56
+          },
+          {
+            "code": "00902.HK",
+            "name": "华能国际电力股份",
+            "shares": 280000,
+            "delta": 0,
+            "op": "hold",
+            "costPriceHKD": 3.908,
+            "marketValueCNY": 1481458,
+            "weight": 0.07550930597666347,
+            "profitAmountCNY": 549165,
+            "profitRatio": 0.5890481064483112,
+            "currentPriceHKD": 6.21
+          },
+          {
+            "code": "00883.HK",
+            "name": "中国海洋石油",
+            "shares": 30000,
+            "delta": 0,
+            "op": "hold",
+            "costPriceHKD": 25.66,
+            "marketValueCNY": 556697,
+            "weight": 0.028374617511458727,
+            "profitAmountCNY": -99173,
+            "profitRatio": -0.15120810600155882,
+            "currentPriceHKD": 21.78
+          },
+          {
+            "code": "01030.HK",
+            "name": "新城发展",
+            "shares": 550000,
+            "delta": 0,
+            "op": "hold",
+            "costPriceHKD": 0.78,
+            "marketValueCNY": 613866,
+            "weight": 0.03128849796799538,
+            "profitAmountCNY": 248358,
+            "profitRatio": 0.6794871794871795,
+            "currentPriceHKD": 1.31
+          },
+          {
+            "code": "00700.HK",
+            "name": "腾讯控股",
+            "shares": 300,
+            "delta": 0,
+            "op": "hold",
+            "costPriceHKD": 366.769,
+            "marketValueCNY": 91760,
+            "weight": 0.0046769695235495306,
+            "profitAmountCNY": -1986,
+            "profitRatio": -0.02118227003917999,
+            "currentPriceHKD": 359
+          }
+        ]
+      },
+      "audit": {
+        "by": "雪球 8 月官方月报（持仓 OCR）",
+        "verified": true
+      }
+    }
+  ]
+}
